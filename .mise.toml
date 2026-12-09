@@ -9,7 +9,7 @@
 
 [tools]
 # Runtime
-node = "22.20.0"
+node = "22.24.0"
 
 # Package manager (locked version for consistency)
 pnpm = "10.14.0"
